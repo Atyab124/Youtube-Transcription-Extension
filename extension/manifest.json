@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Realtime Captions (Translated)",
+  "version": "1.0.0",
+  "description": "Realtime captions with translation for YouTube videos",
+  "permissions": [
+    "activeTab",
+    "tabCapture",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "http://127.0.0.1:8787/*",
+    "ws://127.0.0.1:8787/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Start Realtime Captions"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": []
+}

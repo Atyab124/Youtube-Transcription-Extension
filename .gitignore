@@ -1,0 +1,11 @@
+/env
+test.py
+backend/models/
+backend/.env
+backend/node_modules/
+backend/dist/
+extension/node_modules/
+extension/dist/
+*.log
+.DS_Store
+API_KEYS
